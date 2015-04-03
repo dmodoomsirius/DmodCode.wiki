@@ -21,16 +21,16 @@ We poll using the widget that is made by a curse team member named citricsquid. 
 ```
 Now i will explain what that code block Represents.
 
-"DarkMenagerie" is the name of the mod.
+`"DarkMenagerie"` is the name of the mod.
 
-""function": "CheckCurse"," tells Nemp to check the CheckCurse function.
+`"function": "CheckCurse",` tells Nemp to check the CheckCurse function.
 
-""active": false," Tells nemp if it should actively check that mod.
+`"active": false,` Tells nemp if it should actively check that mod.
 
-""curse": {" starts the curse block.
+`"curse": {` starts the curse block.
 
-""id": "224039"" tells the CheckCurse function the id of the mod.
+`"id": "224039"` tells the CheckCurse function the id of the mod.
 
-""name": "dark-menagerie"," tells the CheckCurse function the name of the mod.
+`"name": "dark-menagerie",` tells the CheckCurse function the name of the mod.
 
-""regex": "Dark Menagerie (?P<version>.+)"" tells the nemp CheckCurse Function the regex to look for.
+`"regex": "Dark Menagerie (?P<version>.+)"` tells the nemp CheckCurse Function the regex to look for.
