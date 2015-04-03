@@ -8,12 +8,14 @@ Here is information on how we poll curseForge mods.
 <br />
 We poll using the widget that is made by a curse team member named citricsquid. The project must have a beta or a release and must not be marked as experimental as they do not sync across sites. The Widget polls curse.com. We poll the file name you entered say for [Dark Menagerie](http://minecraft.curseforge.com/mc-mods/224039-dark-menagerie/files) RWTema put it as "Dark Menagerie Beta 2" then the regex would be "Dark Menagerie (?P<version>.+)". Due to the way the widget api polls curse.com it has a one hour caching period before it resets and updates. If its not on that mods json renol wil not know about it. There is a one hour caching between CurseForge and curse.com. 
 
-<br />    "DarkMenagerie": {
-<br />      "function": "CheckCurse",
-<br />      "active": false,
-<br />      "curse": {
-<br />          "id": "224039",
-<br />          "name": "dark-menagerie",
-<br />          "regex": "dark_menagerie-(?P<mc>.+?)-(?P<version>.+?).jar"
-<br />        }
-<br />     },
+```json
+    "DarkMenagerie": {
+     "function": "CheckCurse",
+      "active": false,
+     "curse": {
+          "id": "224039",
+          "name": "dark-menagerie",
+          "regex": "dark_menagerie-(?P<mc>.+?)-(?P<version>.+?).jar"
+        }
+     },
+```
