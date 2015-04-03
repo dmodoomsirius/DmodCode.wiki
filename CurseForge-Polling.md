@@ -19,3 +19,9 @@ We poll using the widget that is made by a curse team member named citricsquid. 
         }
      },
 ```
+Now i will explain what that code block Represents.
+
+"DarkMenagerie" is the name of the mod. 
+""function": "CheckCurse"," tells Nemp to check the CheckCurse function.
+""active": false," Tells nemp if it should actively check that mod.
+""curse": {" starts the curse block.
