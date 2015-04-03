@@ -28,3 +28,9 @@ Now i will explain what that code block Represents.
 ""active": false," Tells nemp if it should actively check that mod.
 
 ""curse": {" starts the curse block.
+
+""id": "224039"" tells the CheckCurse function the id of the mod.
+
+""name": "dark-menagerie"," tells the CheckCurse function the name of the mod.
+
+""regex": "Dark Menagerie (?P<version>.+)"" tells the nemp CheckCurse Function the regex to look for.
