@@ -15,7 +15,7 @@ We poll using the widget that is made by a curse team member named citricsquid. 
      "curse": {
           "id": "224039",
           "name": "dark-menagerie",
-          "regex": "dark_menagerie-(?P<mc>.+?)-(?P<version>.+?).jar"
+          "regex": "Dark Menagerie (?P<version>.+)"
         }
      },
 ```
