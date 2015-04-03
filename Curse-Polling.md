@@ -6,7 +6,7 @@ Due to what we poll at this point in time for curse mods polling can take up to 
 ###New
 Here is information on how we poll Curse mods. 
 <br />
-We poll using the widget that is made by a curse team member named citricsquid. The project must have a beta or a release and must not be marked as experimental as they do not sync across sites. The Widget polls curse.com. We poll the file name you entered. If it isn't in the mod's json data, then Renol will not know about it. Due to the way the widget api polls curse.com, it has a one hour caching period before it resets and updates. Data between CurseForge and curse.com is also cached for one hour, so the total delay can be up to two hours.
+We poll using the widget that is made by a curse team member named citricsquid. The project must have a beta or a release and must not be marked as experimental as they do not sync across sites. The Widget polls curse.com. We poll the file name you entered. If it isn't in the mod's json file, then Renol will not know about it. Due to the way the widget api polls curse.com, it has a one hour caching period before it resets and updates. Data between CurseForge and curse.com is also cached for one hour, so the total delay can be up to two hours.
 
 Example: In the case of [Dark Menagerie](http://minecraft.curseforge.com/mc-mods/224039-dark-menagerie/files), RWTema set the file name to be "Dark Menagerie Beta 2". The regex for retrieving the mod version would be "Dark Menagerie (?P<version>.+)". 
 
